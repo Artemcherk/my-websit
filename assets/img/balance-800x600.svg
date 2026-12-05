@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Балансировочный станок">
+<defs><linearGradient id="balanceabg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b212a"/><stop offset="1" stop-color="#05080b"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#balanceabg)"/>
+<circle cx="400.0" cy="264.0" r="210.0" fill="none" stroke="#ff6a13" stroke-opacity=".22" stroke-width="3"/>
+<circle cx="400.0" cy="264.0" r="132.0" fill="none" stroke="#ff6a13" stroke-opacity=".14" stroke-width="2"/>
+<circle cx="400.0" cy="264.0" r="186.0" fill="#0c1015" stroke="#3a424c" stroke-width="9"/>
+<line x1="574.0" y1="264.0" x2="460.0" y2="264.0" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="523.0" y1="387.0" x2="442.4" y2="306.4" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="400.0" y1="438.0" x2="400.0" y2="324.0" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="277.0" y1="387.0" x2="357.6" y2="306.4" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="226.0" y1="264.0" x2="340.0" y2="264.0" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="277.0" y1="141.0" x2="357.6" y2="221.6" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="400.0" y1="90.0" x2="400.0" y2="204.0" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/><line x1="523.0" y1="141.0" x2="442.4" y2="221.6" stroke="#95a0ad" stroke-width="4" opacity="0.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="264.0" r="45.0" fill="#12161b" stroke="#ff6a13" stroke-width="3"/>
+<rect x="144.0" y="480.0" width="512.0" height="72.0" rx="14" fill="#141a21" stroke="#2c343d" stroke-width="2"/>
+<text x="400.0" y="531.0" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="33.0" fill="#c8f24a" opacity=".85">0 — 5 — 10</text>
+</svg>

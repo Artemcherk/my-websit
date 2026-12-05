@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Ремонт бокового пореза шины">
+<defs><linearGradient id="repairbbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2027"/><stop offset="1" stop-color="#05080b"/></linearGradient>
+<linearGradient id="repairbrub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d454f"/><stop offset="1" stop-color="#171c23"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#repairbbg)"/>
+<path d="M72.0 528.0 Q 384.0 64.0 720.0 224.00000000000003" stroke="url(#repairbrub)" stroke-width="176.0" fill="none" stroke-linecap="round"/>
+<path d="M264.0 448.00000000000006 Q 480.0 160.0 660.0 272.0" stroke="#090c10" stroke-width="22.400000000000002" fill="none" stroke-linecap="round"/>
+<path d="M528.0 288.0 l84.00000000000001 128.0" stroke="#ff6a13" stroke-width="6" stroke-linecap="round"/>
+<circle cx="600.0" cy="400.0" r="104.0" fill="none" stroke="#c8f24a" stroke-width="3" stroke-dasharray="12 11" opacity=".8"/>
+<rect x="768.0" y="480.0" width="312.0" height="52.0" rx="9" fill="#ff6a13" opacity=".24"/>
+<rect x="768.0" y="568.0" width="204.00000000000003" height="44.0" rx="9" fill="#ff6a13" opacity=".13"/>
+</svg>

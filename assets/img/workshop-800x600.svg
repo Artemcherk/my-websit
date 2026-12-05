@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Помещение шиномонтажной мастерской">
+<defs>
+<linearGradient id="workshopawall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2027"/><stop offset="1" stop-color="#070a0d"/></linearGradient>
+<linearGradient id="workshopafloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#333b45"/><stop offset="1" stop-color="#12171d"/></linearGradient>
+<linearGradient id="workshopalamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc38d" stop-opacity=".5"/><stop offset="1" stop-color="#ff6a13" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#workshopawall)"/>
+<path d="M0 396.0 L800 360.0 L800 600 L0 600 Z" fill="url(#workshopafloor)"/>
+<g><line x1="0" y1="396" x2="800" y2="357" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="419" x2="800" y2="380" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="442" x2="800" y2="403" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="464" x2="800" y2="425" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="487" x2="800" y2="448" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="510" x2="800" y2="471" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="533" x2="800" y2="494" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="556" x2="800" y2="517" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="578" x2="800" y2="539" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="601" x2="800" y2="562" stroke="#04070a" stroke-width="2" opacity=".6"/><line x1="0" y1="396" x2="0" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="57" y1="395" x2="40" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="114" y1="394" x2="80" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="171" y1="393" x2="120" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="229" y1="391" x2="160" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="286" y1="390" x2="200" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="343" y1="389" x2="240" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="400" y1="388" x2="280" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="457" y1="387" x2="320" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="514" y1="386" x2="360" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="571" y1="385" x2="400" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="629" y1="383" x2="440" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="686" y1="382" x2="480" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="743" y1="381" x2="520" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/><line x1="800" y1="380" x2="560" y2="600" stroke="#04070a" stroke-width="2" opacity=".5"/></g>
+<g><ellipse cx="480.0" cy="180.0" rx="240.0" ry="132.0" fill="url(#workshopalamp)"/>
+<rect x="448.00000000000006" y="60.0" width="64.0" height="24.0" rx="7" fill="#e9edf2" opacity=".9"/></g>
+<g><rect x="48.0" y="180.0" width="80.0" height="132.0" rx="8" fill="#1d242c" stroke="#2f3742" stroke-width="2"/>
+<rect x="60.0" y="198.0" width="56.00000000000001" height="54.0" rx="5" fill="#ff6a13" opacity=".45"/></g>
+<g transform="translate(144.0,228.0)">
+<circle cx="72.0" cy="144.0" r="120.0" fill="#090c10"/>
+<circle cx="72.0" cy="144.0" r="69.0" fill="#3a424c"/>
+<circle cx="72.0" cy="144.0" r="24.0" fill="#12161b" stroke="#838e9b" stroke-width="4"/></g>
+<g transform="translate(400.0,276.0)">
+<circle cx="72.0" cy="114.0" r="99.0" fill="#090c10"/>
+<circle cx="72.0" cy="114.0" r="57.0" fill="#3a424c"/>
+<circle cx="72.0" cy="114.0" r="21.000000000000004" fill="#12161b" stroke="#838e9b" stroke-width="4"/></g>
+<rect x="0" y="516.0" width="800" height="10.799999999999999" fill="#ff6a13" opacity=".25"/>
+</svg>
